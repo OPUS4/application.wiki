@@ -5,8 +5,6 @@ Die Möglichkeiten des Projekt-Managements auf GitHub und ihre Nutzung entwickel
 Die Begriffe Issue und Ticket verwenden wir äquivalent. 
 
 # Issues
-
-## Issues melden
    
 Nutzer sollten Vorschläge, Anforderungen oder Probleme als Issues für das **application** Git-Repository melden. Dieses Repository wird auch für die Installation von OPUS 4 genutzt und stellt daher einen guten Anlaufpunkt dar. 
 
