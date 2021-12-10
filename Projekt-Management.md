@@ -36,8 +36,8 @@ Wenn der Beta-Typ ohne Beschreibung verwendet wird, sollte es ein Issue geben, d
 
 # Milestones
 
-Wir verwenden Milestones, um Releases zu planen. Nur Issues, keine Projekte, können Milestones zugeordnet werden, wenn klar ist, dass sie für den Release notwendig sind. Die Milestones dienen als grobe Roadmap. Die Entscheidung, ob ein Issue zu einem Milestone gehört wird in der Regel durch einen Entwickler getroffen.
+Wir verwenden Milestones, um Releases zu planen. Nur Issues, keine Projekte, können Milestones zugeordnet werden, wenn klar ist, dass sie für den Release notwendig sind. Die Milestones dienen als grobe Roadmap. Die Entscheidung, ob ein Issue zu einem Milestone gehört wird in der Regel durch einen Entwickler getroffen. 
 
 https://github.com/OPUS4/application/milestones
 
-Es kann Sinn machen ein zusätzliches Issue in **application** anzulegen, auch wenn die eigentlichen Arbeiten in einer anderen Komponente stattfinden, damit die Aufgabe mit einem Milestone verknüpft werden kann und dort sichtbar ist. 
+Da viele Arbeiten in anderen Repositories stattfinden gibt die Progress-Anzeige bei den Milestones momentan keinen guten Überblick über den Umfang der notwendigen Arbeiten. Es macht Sinn ein zusätzliches Issue in **application** anzulegen, auch wenn die eigentlichen Arbeiten in einer anderen Komponente stattfinden, damit die Aufgabe mit einem Milestone verknüpft werden kann und dort sichtbar ist. 
