@@ -9,7 +9,7 @@ Der Code von OPUS 4 ist über mehrere Pakete/Komponenten verteilt.
 
 Die Zahl der Pakete wird zunehmen, um den Code besser strukturieren und warten zu können. Generell ist es denkbar, bei kleinen lokalen Änderungen nur eine neue Version des entsprechende Pakets zu veröffentlichen. Mit dem Umstieg auf Laminas besteht auch das Ziel verstärkt unabhängige Module als Pakete implementieren zu können, die dann zu einer OPUS 4 Installation hinzugefügt werden können, ohne eine neue Version von OPUS 4 veröffentlichen zu müssen. Das wäre z.B. für Export/Import-Format und Klassifikationen nützlich.
 
-# Was gehört in welches Package?
+# Was gehört in welches Paket?
 
 Die meisten Pakete sind von **opus4-common** abhängig. Das heißt auch, dass bei Änderungen in diesem während der Entwicklung die meisten anderen Pakete mit angefasst werden müssen, um die Abhängigkeiten in `composer.json` anzupassen. 
 
