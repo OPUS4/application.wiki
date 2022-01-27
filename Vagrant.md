@@ -9,6 +9,9 @@ https://www.vagrantup.com/intro
 
 VirtualBox unterstützt nicht den M1-Chip von Apple. Daher ist die Nutzung von Vagrant auf Apple Systemen mit M1 nicht möglich.
 
+__Vagrant sollte nicht mit bereits konfigurierten Instanzen genutzt werden, da die Konfigurationsdateien, wie `config.ini` und
+`apache.conf`, bei der Initialisierung (provisioning) überschrieben werden.__
+
 # OPUS 4 mit Vagrant testen
 
 Das folgende soll nur einen sehr kurzen Überblick geben wie Vagrant mit OPUS 4 genutzt werden kann. Die Anleitung bezieht sich auf die OPUS 4 Application, aber VMs können für die Entwicklung aller OPUS 4 Pakete verwendet werden.
