@@ -1,8 +1,8 @@
-Mit Vagrant lässt sich mit einem Kommando eine Virtuelle Maschine erzeugen, die für Tests verwendet werden kann. Insbesondere der Test von OPUS 4 Versionen auf Branches ist damit sehr einfach. Das funktioniert mit Linux, Windows oder Mac OS-X. Es müssen Vagrant und VirtualBox installiert sein.
+Mit Vagrant lässt sich mit einem Kommando eine Virtuelle Maschine erzeugen, die für Tests verwendet werden kann. Insbesondere der Test von OPUS 4 Versionen auf Branches ist damit sehr einfach. Das funktioniert mit Linux, Windows oder Mac OS-X. Es müssen **Vagrant** und **VirtualBox** installiert sein.
 
-Die OPUS 4 Dateien liegen dabei im lokalen Dateisystem und können mit einem beliebigen Editor bearbeitet werden. Innerhalb der VM ist das Verzeichnis unter `/vagrant` verfügbar. 
+Die OPUS 4 Dateien liegen dabei im lokalen Dateisystem und können mit einem beliebigen Editor bearbeitet werden. Innerhalb der VM ist das Verzeichnis unter `/vagrant` verfügbar.
 
-Die Vagrant Konfiguration findet sich in der Datei `Vagrantfile`. 
+Die VM basiert auf Ubuntu 20.04. Die Vagrant Konfiguration findet sich in der Datei `Vagrantfile`. 
 
 Mehr Information sind auf der Vagrant Webseite verfügbar. 
 https://www.vagrantup.com/intro
