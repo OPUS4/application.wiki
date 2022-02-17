@@ -1,5 +1,3 @@
-# Debugging with Vagrant and PhpStorm
-
 This guide shows how to enable step debugging with [PhpStorm](https://www.jetbrains.com/phpstorm/) and [Xdebug](http://xdebug.org) for a development environment running with [Vagrant](https://www.vagrantup.com/) and [VirtualBox](https://www.virtualbox.org/).
 
 
