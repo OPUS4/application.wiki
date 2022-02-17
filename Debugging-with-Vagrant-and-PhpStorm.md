@@ -106,16 +106,40 @@ Finallly, click `OK` to save and dismiss the dialog. This will bring you back to
 
 <img width="936" alt="PhpStorm-Preferences-PHP-CLI-interpreters" src="https://user-images.githubusercontent.com/1410036/154429047-8dab759e-0324-4f1b-9fdd-13d11662fb4f.png">
 
+Cick `OK` twice to save and dismiss the CLI Interpreters and Preferences dialogs.
+
+
 ### Add a "PHP Remote Debug" configuration
 
+Open `Run > Edit Configurations…`
+
+1. In the Run/Debug Configurations dialog that opens, click the `+` button in the top left.
+2. Choose `PHP Remote Debug` from the popup menu.
+3. `Name`: Enter a name for your new configuration, e.g. "Vagrant".
+4. Mark the checkbox next to `Filter debug connection by IDE key`.
+5. `IDE key (session Id)`: Enter `OPUS4`.
+6. `Server`: Click the `...` button.
+
+In the the dialog that opens (see picture below):
+
+1. If you don't have an "Unnamed" server entry yet, click the `+` button in the top left.
+2. `Name`: Enter a name for your new server entry, e.g. "Vagrant".
+3. `Host`: Enter the address that's returned in the output from running `vagrant ssh` in your project's directory (e.g. `10.0.2.15`).
+4. `Port`: Use the default value: `80`
+5. `Debugger`: Select `Xdebug`.
+6. Mark the checkbox next to `Use path mappings …`.
+7. In the path list, find your project path under `Project Files`, click in the column `Absolute path on the server` and enter `/vagrant`
+
+<img width="936" alt="PhpStorm-Edit-Configurations-Servers" src="https://user-images.githubusercontent.com/1410036/154441645-c43975eb-abde-4ceb-98f1-c48e08528429.png">
+
+Finallly, click `OK` to save and dismiss the dialog.
+
+
+## Start debugging
+
 (TODO)
 
 
-### Start debugging
-
-(TODO)
-
-
-### Ressources
+## Ressources
 
 (TODO)
