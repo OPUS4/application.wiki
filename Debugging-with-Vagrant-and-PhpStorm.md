@@ -132,7 +132,7 @@ In the dialog that opens (see picture below):
 6. Mark the checkbox next to `Use path mappings …`.
 7. In the path list, find your project path under `Project Files`, click in the column `Absolute path on the server` and enter `/vagrant`
 
-
+<img width="936" alt="PhpStorm-Edit-Configurations-Servers" src="https://user-images.githubusercontent.com/1410036/154449242-d7531ad8-6f07-4be9-8450-6cd21126b1ad.png">
 
 Finallly, click `OK` to save and dismiss the dialog.
 
