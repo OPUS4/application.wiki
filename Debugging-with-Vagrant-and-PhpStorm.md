@@ -3,6 +3,7 @@
 This guide shows how to enable step debugging with [PhpStorm](https://www.jetbrains.com/phpstorm/) and [Xdebug](http://xdebug.org) for a development environment running with [Vagrant](https://www.vagrantup.com/) and [VirtualBox](https://www.virtualbox.org/).
 
 
+
 ## Prerequisites and used versions
 
 * PhpStorm (2021.2.4) with [installed](https://www.jetbrains.com/help/phpstorm/2021.2/managing-plugins.html#install_plugin_from_repo) and enabled _Vagrant_ plugin. This plugin may be already installed & enabled. See `PhpStorm > Preferences > Plugins`.
@@ -67,6 +68,7 @@ Also, in your Vagrant machine, the file `/etc/php/7.2/mods-available/xdebug.ini`
     xdebug.client_port=9003
 
 
+
 ## PhpStorm configuration for Vagrant
 
 ### Run PhpStorm with admin rights
@@ -91,7 +93,7 @@ To ensure that PhpStorm knows about the path to the Vagrant executable, open `Ph
 2. In the CLI Interpreters dialog that opens, click the `+` button in the top left.
 3. Choose `From Docker, Vagrant, VM, WSL, Remote...` from the popup menu.
 
-In the the dialog that opens (see picture below):
+In the dialog that opens (see picture below):
 
 1. Choose the `Vagrant` option.
 2. Enter these values:
@@ -120,7 +122,7 @@ Open `Run > Edit Configurations…`
 5. `IDE key (session Id)`: Enter `OPUS4`.
 6. `Server`: Click the `...` button.
 
-In the the dialog that opens (see picture below):
+In the dialog that opens (see picture below):
 
 1. If you don't have an "Unnamed" server entry yet, click the `+` button in the top left.
 2. `Name`: Enter a name for your new server entry, e.g. "Vagrant".
@@ -130,16 +132,50 @@ In the the dialog that opens (see picture below):
 6. Mark the checkbox next to `Use path mappings …`.
 7. In the path list, find your project path under `Project Files`, click in the column `Absolute path on the server` and enter `/vagrant`
 
-<img width="936" alt="PhpStorm-Edit-Configurations-Servers" src="https://user-images.githubusercontent.com/1410036/154441645-c43975eb-abde-4ceb-98f1-c48e08528429.png">
+
 
 Finallly, click `OK` to save and dismiss the dialog.
 
 
+
 ## Start debugging
 
-(TODO)
+### PhpStorm toolbar
+
+1. `Select Run/Debug Configuration` popup menu: Make sure your `Vagrant` Debug configuration is selected.
+2. Click the green `Debug 'Vagrant'` button next to the popup menu and play button.
+
+<img width="258" alt="PhpStorm-Toolbar-Debugging" src="https://user-images.githubusercontent.com/1410036/154446506-32af406a-9a45-44a6-9ad3-5c8473929caf.png">
 
 
-## Ressources
+### Add some breakpoint(s)
 
-(TODO)
+Add a breakpoint somewhere in your OPUS4 code, e.g. in a test function.
+
+
+### Start and connect to your Vagrant machine
+
+If necessary, open a Terminal window with your project's root directory and start and connect to your Vagrant machine:
+
+    vagrant up
+    vagrant ssh
+
+
+### Run your OPUS4 test(s)
+
+For example, to run a single test function from `CollectionTest`:
+
+    vendor/bin/phpunit --filter=testConstructorForExistingCollection tests/Opus/CollectionTest.php
+
+
+### Stop debugging
+
+To stop debugging again, click the red square `Stop 'Vagrant'` button.
+
+<img width="256" alt="PhpStorm-Toolbar-Debugging-02" src="https://user-images.githubusercontent.com/1410036/154447272-3d7c7dfc-3678-4210-9d03-73e6a6559b17.png">
+
+
+
+## Resources
+
+* [Configure remote PHP interpreters](https://www.jetbrains.com/help/phpstorm/2021.2/configuring-remote-interpreters.html)
