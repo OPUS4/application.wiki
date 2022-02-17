@@ -104,6 +104,7 @@ PhpStorm will display any errors in this dialog. If there are no errors, the `Va
 
 Finallly, click `OK` to save and dismiss the dialog. This will bring you back to the CLI Interpreters dialog which now looks like this:
 
+<img width="936" alt="PhpStorm-Preferences-PHP-CLI-interpreters" src="https://user-images.githubusercontent.com/1410036/154429047-8dab759e-0324-4f1b-9fdd-13d11662fb4f.png">
 
 ### Add a "PHP Remote Debug" configuration
 
