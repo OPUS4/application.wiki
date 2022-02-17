@@ -134,7 +134,9 @@ In the dialog that opens (see picture below):
 
 <img width="936" alt="PhpStorm-Edit-Configurations-Servers" src="https://user-images.githubusercontent.com/1410036/154449242-d7531ad8-6f07-4be9-8450-6cd21126b1ad.png">
 
-Finallly, click `OK` to save and dismiss the dialog.
+Finallly, click `OK` to save and dismiss the dialog. This will bring you back to the Run/Debug Configurations dialog which now looks like this:
+
+<img width="1116" alt="PhpStorm-Edit-Configurations" src="https://user-images.githubusercontent.com/1410036/154453276-8d6a3347-801e-4da5-b4b4-69956a863896.png">
 
 
 
@@ -167,8 +169,11 @@ For example, to run a single test function from `CollectionTest`:
 
     vendor/bin/phpunit --filter=testConstructorForExistingCollection tests/Opus/CollectionTest.php
 
+This should open PhpStorm and break at your set breakpoint(s).
 
-### Stop debugging
+
+
+## Stop debugging
 
 To stop debugging again, click the red square `Stop 'Vagrant'` button.
 
