@@ -1,3 +1,5 @@
+[Liste aller Releases](https://github.com/OPUS4/application/releases) 
+
 ## Release Checkliste
 
 1. Versionen der Abhängigkeiten in `composer.json` prüfen
