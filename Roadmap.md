@@ -2,7 +2,11 @@
 
 Es gibt viele offene Wünsche und Anforderungen. Es kommen immer wieder neue dazu. 
 
+TODO 
+
 ## Stabiler Betrieb 
+
+TODO
 
 Momentan befindet sich die Entwicklung von OPUS 4 im Umbruch. Um die Kompatibilität mit aktuellen und zukünftigen Betriebssystemen sicherzustellen, müssen alte Abhängigkeiten, alte Softwarebibliotheken, durch aktuelle Versionen ersetzt werden.
 
@@ -11,6 +15,8 @@ OPUS 4 verwendet bisher immer noch Zend Framework 1, dass nur mit PHP bis zur Ve
 Durch den Umstieg auf Laminas muss auch die Anbindung an die Datenbank neu implementiert werden. Die alte Implementation basiert auf Zend Framework 1 und funktioniert nicht mehr mit der DB-Funktionalität in Laminas. Außerdem wird Laminas-DB nicht mehr weiter entwickelt. Die Empfehlung ist auf andere Technologien, wie Doctrine umzusteigen. 
 
 ## Vereinfachte Entwicklung
+
+TODO
 
 # Kommende Releases
 
@@ -34,7 +40,11 @@ Laminas und alle anderen Abhängigkeiten werden auf die aktuellsten Versionen um
 
 # Weitere Entwicklung
 
+TODO
 
+## Externe Entwicklung
+
+TODO
 
 # Dokumentation
 
@@ -44,7 +54,4 @@ TODO
 
 TODO
 
-## Externe Entwicklung
-
-TODO
 
