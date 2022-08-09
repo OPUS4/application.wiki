@@ -1,18 +1,13 @@
 # Ziele
 
-Es gibt viele offene Wünsche und Anforderungen. Es kommen immer wieder neue dazu. 
-
-TODO 
+Es gibt viele offene Wünsche und Anforderungen. Es kommen immer wieder neue hinzu. Aktuell müssen technische Verbesserungen und die Grundlagen für eine einfachere Entwicklung im Vordergrund stehen. Die wichtigsten Ziele sind daher momentan die technischen Voraussetzungen für einen stabilen Betrieb von OPUS 4 und die Bereinigung und Modularisierung der Code-Basis für eine einfachere Entwicklung.
 
 ## Stabiler Betrieb 
 
-TODO
+Um die Kompatibilität mit aktuellen und zukünftigen Betriebssystemen sicherzustellen, müssen alte Softwarebibliotheken, durch aktuelle Versionen ersetzt werden. OPUS 4 verwendet bisher immer noch Zend Framework 1, dass nur mit PHP bis zur Version 7.1 verwendet werden kann. Der Code muss daher auf Laminas, dem Nachfolder des Zend Framework, umgestellt werden. Dafür sind umfangreiche Änderungen notwendig, vieles wird aber auch gleich bleiben. Der Umstieg auf eine völlig neue Software-Plattform wäre noch aufwendiger.
 
-Momentan befindet sich die Entwicklung von OPUS 4 im Umbruch. Um die Kompatibilität mit aktuellen und zukünftigen Betriebssystemen sicherzustellen, müssen alte Abhängigkeiten, alte Softwarebibliotheken, durch aktuelle Versionen ersetzt werden.
-
-OPUS 4 verwendet bisher immer noch Zend Framework 1, dass nur mit PHP bis zur Version 7.1 verwendet werden kann. Der Code muss auf Laminas, dem Nachfolder des Zend Framework, umgestellt werden. Dafür sind umfangreiche Arbeiten am Code von OPUS 4 notwendig, vieles wird aber auch gleich bleiben. Ein Umstieg auf eine völlig neue Plattform wäre noch aufwendiger.
-
-Durch den Umstieg auf Laminas muss auch die Anbindung an die Datenbank neu implementiert werden. Die alte Implementation basiert auf Zend Framework 1 und funktioniert nicht mehr mit der DB-Funktionalität in Laminas. Außerdem wird Laminas-DB nicht mehr weiter entwickelt. Die Empfehlung ist auf andere Technologien, wie Doctrine umzusteigen. 
+Für den Umstieg auf Laminas ist es auch erforderlich die Anbindung an die Datenbank neu zu implementieren, da der existierende Code nicht einfach für Laminas-DB angepasst werden kann. Außerdem wird Laminas-DB nicht mehr weiter entwickelt. Wir steigen daher auf 
+Doctrine um. Im Rahmen der neuen Implementation wird der Code vereinfacht und besser dokumentiert. Es werden die Grundlagen für den weiteren Ausbau des Datenmodells von OPUS 4 gelegt.
 
 ## Vereinfachte Entwicklung
 
@@ -40,18 +35,18 @@ Laminas und alle anderen Abhängigkeiten werden auf die aktuellsten Versionen um
 
 # Weitere Entwicklung
 
-TODO
+Nach dem Release von 5.1 können neue Funktionen und Erweiterungen wieder mehr Aufmerksamkeit bekommen. Es muss aber auch weiter an grundlegenden Verbesserungen im Code-Basis. Die Modularisierung muss weiter fortgesetzt werden, um die Weiterentwicklung, insbesondere extern, zu vereinfachen. Das Publish-Modul muss komplett ersetzt werden, um dort Verbesserungen umsetzen zu können.
 
 ## Externe Entwicklung
 
-TODO
+Durch die verstärkte Modularisierung von OPUS 4 wird die externe Entwicklung einfacher, weil es mehr Möglichkeiten gibt Erweiterungen ohne Eingriffe in den zentralen OPUS 4 Code umzusetzen. Im Idealfall können Erweiterungen einfach zusätzlich installiert werden, ohne das dafür ein neuer Release von OPUS 4 notwendig ist. Dafür sind gut dokumentierte und stabile APIs notwendig. 
 
 # Dokumentation
 
-TODO 
+Das [OPUS 4 Handbuch](https://www.opus-repository.org/userdoc) muss für die neuen Versionen angepasst werden. Die Entwickler-Dokumentation muss weiter ausgebaut werden. Diese Dokumentation wird schrittweise in die GitHub Wikis wandern. 
 
 # OPUS 4 Community
 
-TODO
+Für die Kommunikation mit Nutzern und Betreibern von OPUS 4 Repositorien sollen verstärkt die Möglichkeiten von GitHub eingesetzt werden. Insbesondere für die Planung von neuen Funktionen und Erweiterungen ist die Zuarbeit aus der OPUS 4 Community wichtig, um Entwicklungszeiten verkürzen zu können. Anforderungen sollten auch während des aktuellen, technischen Umbau von OPUS 4 gesammelt und im Detail ausgearbeitet werden. 
 
 
